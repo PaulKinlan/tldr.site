@@ -118,7 +118,7 @@
       "id": "promptTemplate-1",
       "type": "promptTemplate",
       "configuration": {
-        "template": "Use the search results below to write a few sentences to summarize the latest information on this topic:\n\n##Topic:\n{{query}}\n\n## Search Results {{headlines}}\n\\n## Summary:\n"
+        "template": "Use the search results below to write a few sentences to summarize the latest information on this topic:\n\n##Topic:\n{{query}}\n\n## Search Results {{headlines}}\n\n## Summary:\n"
       }
     },
     {

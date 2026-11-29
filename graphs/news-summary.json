@@ -101,7 +101,7 @@
       "id": "jsonata-5",
       "type": "jsonata",
       "configuration": {
-        "expression": "$join((rss.channel.item.title.`$t`)[[1..20]], `\n`)"
+        "expression": "$join((rss.channel.item.title.`$t`)[[0..19]], `\n`)"
       }
     },
     {
@@ -116,7 +116,7 @@
       "id": "promptTemplate-1",
       "type": "promptTemplate",
       "configuration": {
-        "template": "Use the news headlines below to write a few sentences to summarize the latest news on this topic:\n\n##Topic:\n{{query}}\n\n## Headlines {{headlines}}\n\\n## Summary:\n"
+        "template": "Use the news headlines below to write a few sentences to summarize the latest news on this topic:\n\n##Topic:\n{{query}}\n\n## Headlines {{headlines}}\n\n## Summary:\n"
       }
     },
     {

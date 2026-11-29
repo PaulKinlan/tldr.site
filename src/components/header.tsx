@@ -1,11 +1,32 @@
+export interface HeaderProps {
+  currentPath: string;
+}
 
-export function Header() {
+const NAV_LINKS = [
+  { href: "/", label: "Summarize Search" },
+  { href: "/news", label: "Summarize News" },
+  { href: "/about", label: "About" },
+];
+
+export function Header({ currentPath }: HeaderProps) {
+  const normalized = currentPath.split("?")[0] || "/";
+
   return (
-  <header>
-    <nav>
-      <a href="/">Summarize Search</a>
-      <a href="/news">Summarize News</a>
-      <a href="/about">About</a>
-    </nav>
-  </header>)
-};
+    <header>
+      <a href="#content" class="skip-link">
+        Skip to content
+      </a>
+      <nav aria-label="Primary">
+        {NAV_LINKS.map(({ href, label }) => (
+          <a
+            key={href}
+            href={href}
+            aria-current={normalized === href ? "page" : undefined}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
+    </header>
+  );
+}
