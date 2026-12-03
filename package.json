@@ -23,15 +23,15 @@
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^24.0.9",
-    "@vercel/node": "^5.3.2",
-    "esbuild": "^0.25.5",
+    "@vercel/node": "^5.10.2",
+    "esbuild": "^0.28.2",
     "typescript": "^5.9.3",
-    "vite": "^7.0.6"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "@google-labs/breadboard": "^0.27.3",
     "@preact/signals": "^2.11.4",
-    "jsonata": "^2.0.6",
+    "jsonata": "^2.2.1",
     "open-props": "^1.7.23",
     "preact": "^10.29.8",
     "preact-router": "^4.1.2"
