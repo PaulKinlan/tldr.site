@@ -22,18 +22,18 @@
   "homepage": "https://github.com/PaulKinlan/tldr.site#readme",
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
-    "@types/node": "^24.0.9",
-    "@vercel/node": "^5.3.2",
-    "esbuild": "^0.25.5",
-    "typescript": "^5.9.3",
-    "vite": "^7.0.6"
+    "@types/node": "^26.6.11",
+    "@vercel/node": "^34.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
   },
   "dependencies": {
-    "@google-labs/breadboard": "^0.27.3",
+    "@google-labs/breadboard": "^0.35.0",
     "@preact/signals": "^2.11.4",
-    "jsonata": "^2.0.6",
+    "jsonata": "^2.3.0",
     "open-props": "^1.7.23",
-    "preact": "^10.29.8",
+    "preact": "^11.2.0",
     "preact-router": "^4.1.2"
   },
   "engines": {
